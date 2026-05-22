@@ -1,0 +1,40 @@
+# =============================================================================
+# B2B SaaS Retention & Expansion Analytics — full project dependencies
+# =============================================================================
+# Tested on Python 3.10–3.12, macOS / Linux / Windows / Google Colab.
+#
+# Install everything at once:
+#     pip install -r requirements.txt
+#
+# Or by phase if you want a leaner install:
+#     Phase 1 (data gen):  numpy pandas faker scipy
+#     Phase 2 (DuckDB):    + duckdb
+#     Phase 3 (dbt):       + dbt-duckdb
+#     Phase 4 (analyses):  + matplotlib seaborn lifelines scikit-learn shap pyarrow
+#     Phase 5 (dashboard): + streamlit plotly
+# =============================================================================
+
+# ---- Phase 1 — synthetic data generation ----
+numpy==1.26.4
+pandas==2.2.2
+faker==25.2.0
+scipy==1.13.1
+
+# ---- Phase 2 — DuckDB ingestion ----
+duckdb==1.0.0
+
+# ---- Phase 3 — dbt ----
+# dbt-duckdb pulls in dbt-core as a dependency
+dbt-duckdb==1.10.1
+
+# ---- Phase 4 — analyses ----
+matplotlib==3.8.4
+seaborn==0.13.2
+lifelines==0.28.0
+scikit-learn==1.5.0
+shap==0.45.1
+pyarrow==16.1.0
+
+# ---- Phase 5 — Streamlit dashboard ----
+streamlit==1.36.0
+plotly==5.22.0
